@@ -27,7 +27,7 @@ Each model route returns one video clip (MP4) made by the model named in the row
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/sell/media-workflow` | The plan for a picture or video job over Sippar's picture and video models: Sippar searches… | about $0.10, from live model rates | `query` |
+| `POST /api/sippar/sell/media-workflow` | The plan for a picture or video job over Sippar's picture and video models: Sippar searches… | $0.10 | `query` |
 | `POST /api/sippar/sell/video-fal-alibaba-happyhorse-1-1-reference-to-video` | alibaba/happyhorse-1.1/reference-to-video | $0.85 | `query` |
 | `POST /api/sippar/sell/video-fal-alibaba-wan-3-0-image-to-video` | alibaba/wan-3.0/image-to-video, AntSeed sellers Open Forge, OpenCheap | $0.61 | `query` |
 | `POST /api/sippar/sell/video-fal-alibaba-wan-3-0-prime-image-to-video` | alibaba/wan-3.0-prime/image-to-video, AntSeed sellers Open Forge, OpenCheap | $0.85 | `query` |
@@ -38,7 +38,7 @@ Each model route returns one video clip (MP4) made by the model named in the row
 | `POST /api/sippar/sell/video-fal-bytedance-seedance-2-0-fast-text-to-video` | bytedance/seedance-2.0/fast/text-to-video | $1.45 | `query` |
 | `POST /api/sippar/sell/video-fal-bytedance-seedance-2-0-image-to-video` | bytedance/seedance-2.0/image-to-video | $1.11 | `query` |
 | `POST /api/sippar/sell/video-fal-bytedance-seedance-2-0-text-to-video` | bytedance/seedance-2.0/text-to-video | $1.81 | `query` |
-| `POST /api/sippar/sell/video-fal-bytedance-seedance-2-5-image-to-video` | bytedance/seedance-2.5/image-to-video | $1.61 | `query` |
+| `POST /api/sippar/sell/video-fal-bytedance-seedance-2-5-image-to-video` | bytedance/seedance-2.5/image-to-video | $1.85 | `query` |
 | `POST /api/sippar/sell/video-fal-bytedance-seedance-2-5-reference-to-video` | bytedance/seedance-2.5/reference-to-video, AntSeed sellers Open Forge, SCloud | $1.61 | `query` |
 | `POST /api/sippar/sell/video-fal-bytedance-seedance-2-5-text-to-video` | bytedance/seedance-2.5/text-to-video | $2.81 | `query` |
 | `POST /api/sippar/sell/video-fal-google-gemini-omni-flash-v1-1-image-to-video` | google/gemini-omni-flash/v1.1/image-to-video | $0.61 | `query` |
@@ -97,8 +97,8 @@ Each model route returns one video clip (MP4) made by the model named in the row
 | `POST /api/sippar/sell/video-ltx-2-5-pro-image-to-video` | ltx-2-5-pro-image-to-video | $0.54 | `query` |
 | `POST /api/sippar/sell/video-ltx-2-5-pro-text-to-video` | ltx-2-5-pro-text-to-video | $0.54 | `query` |
 | `POST /api/sippar/sell/video-minimax-h3-image-to-video` | minimax-h3-image-to-video | $0.35 | `query` |
-| `POST /api/sippar/sell/video-minimax-h3-max-image-to-video` | minimax-h3-max-image-to-video | about $0.24, from live model rates | `query` |
-| `POST /api/sippar/sell/video-minimax-h3-max-text-to-video` | minimax-h3-max-text-to-video | about $0.24, from live model rates | `query` |
+| `POST /api/sippar/sell/video-minimax-h3-max-image-to-video` | minimax-h3-max-image-to-video | $0.24 | `query` |
+| `POST /api/sippar/sell/video-minimax-h3-max-text-to-video` | minimax-h3-max-text-to-video | $0.24 | `query` |
 | `POST /api/sippar/sell/video-minimax-h3-text-to-video` | minimax-h3-text-to-video | $0.35 | `query` |
 | `POST /api/sippar/sell/video-pixverse-c1-image-to-video` | pixverse-c1-image-to-video | $0.23 | `query` |
 | `POST /api/sippar/sell/video-pixverse-c1-text-to-video` | pixverse-c1-text-to-video | $0.23 | `query` |
@@ -124,8 +124,8 @@ Each model route returns one video clip (MP4) made by the model named in the row
 | `POST /api/sippar/sell/video-vidu-q3-text-to-video` | vidu-q3-text-to-video | $0.59 | `query` |
 | `POST /api/sippar/sell/video-wan-2-7-video-to-video` | wan-2-7-video-to-video | $0.75 | `query` |
 | `POST /api/sippar/sell/video-wan-3-0-image-to-video` | wan-3-0-image-to-video, AntSeed sellers Apex Ant, Venice.ai Proxy, attacompute.ai | $0.44 | `query` |
-| `POST /api/sippar/sell/video-wan-3-0-prime-image-to-video` | wan-3-0-prime-image-to-video, AntSeed sellers Apex Ant | about $0.42, from live model rates | `query` |
-| `POST /api/sippar/sell/video-wan-3-0-prime-text-to-video` | wan-3-0-prime-text-to-video, AntSeed sellers Apex Ant | about $0.42, from live model rates | `query` |
+| `POST /api/sippar/sell/video-wan-3-0-prime-image-to-video` | wan-3-0-prime-image-to-video, AntSeed sellers Apex Ant | $0.42 | `query` |
+| `POST /api/sippar/sell/video-wan-3-0-prime-text-to-video` | wan-3-0-prime-text-to-video, AntSeed sellers Apex Ant | $0.42 | `query` |
 | `POST /api/sippar/sell/video-wan-3-0-text-to-video` | wan-3-0-text-to-video, AntSeed sellers Apex Ant, Venice.ai Proxy, attacompute.ai | $0.44 | `query` |
 | `POST /api/sippar/sell/website-video` | A video of a website | $0.09 | `url` |
 
