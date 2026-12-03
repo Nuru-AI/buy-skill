@@ -50,7 +50,8 @@ body:   {"query": "Write a one-file HTML page that ... (the whole job, with its 
 
 ## Failures
 
-- A slow product, such as a video clip, answers in a minute or two. Keep the request open until it answers.
+- A slow product, such as a video clip, can take minutes. Send `Prefer: respond-async` with the paid call to get
+  a free `statusUrl` at once; GET it, unpaid, until `status` is `ready` or `failed`, `Retry-After` seconds apart.
 - If a paid call fails, times out or answers with an error, do not pay again. Tell the user, and reach Sippar
   through the terms page with the payment's transaction reference (`buy receipts` lists it). A call that failed
   before Sippar spent anything leaves the payment unused, and Sippar reconciles it.
