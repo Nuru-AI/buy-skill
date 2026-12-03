@@ -28,7 +28,7 @@ From $0.0025 to $0.25 a call. Each price is one default call, and the 402 quotes
 | `POST /api/sippar/sell/3d-models` | Public 3D models on Sketchfab | $0.02 | `query` |
 | `POST /api/sippar/sell/app-store` | Public Apple App Store data, bought live for each request from an Apify Actor (Apple App… | $0.02 | `query` |
 | `POST /api/sippar/sell/audience-profile` | Who chooses and pays for a product or category (for a business purchase, who decides on it,… | $0.02 | `query` |
-| `POST /api/sippar/sell/community-forums` | Public Mastodon, Lemmy and Discourse data, bought live from an Apify Actor for each request… | $0.02 | `query` |
+| `POST /api/sippar/sell/community-forums` | Public Mastodon, Lemmy and Discourse data, bought live from an Apify Actor for each request… | $0.02 | `query`, `by` |
 | `POST /api/sippar/sell/company-funding` | A company's Reg D offering history straight from SEC EDGAR: per round: amount offered, amount… | $0.05 | `company` |
 | `POST /api/sippar/sell/facebook-social` | Facebook and Instagram ads from the Meta Ad Library, and a public page's recent posts, as the… | $0.03 | `query` |
 | `POST /api/sippar/sell/funding-events` | Which companies filed a new Regulation D offering in a date window: criteria in, list out,… | $0.25 | `since` |
