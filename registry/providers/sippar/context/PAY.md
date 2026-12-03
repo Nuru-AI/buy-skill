@@ -46,7 +46,7 @@ From $0.0025 to $0.25 a call. Each price is one default call, and the 402 quotes
 | `POST /api/sippar/sell/token-intel` | Canonical token market data for a ticker: price, market cap, FDV, liquidity, 24h change +… | $0.10 | `ticker` |
 | `POST /api/sippar/sell/top-tokens` | Up to the twenty-five largest on-chain token CONTRACTS by fully diluted value on Solana,… | $0.08 | `query` |
 | `POST /api/sippar/sell/video-search` | Public YouTube videos | $0.03 | `query` |
-| `POST /api/sippar/sell/web-content` | The text of one web page, as clean Markdown | $0.005 | `url` |
+| `POST /api/sippar/sell/web-content` | The text of one web page, as clean Markdown | $0.0056 | `url` |
 | `POST /api/sippar/sell/wikipedia-pageviews` | Public attention on Wikipedia, read live from Wikimedia for each purchase | $0.0025 | `query` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
