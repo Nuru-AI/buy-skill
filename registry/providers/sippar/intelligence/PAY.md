@@ -21,15 +21,15 @@ Operator: Elad Mintzer, sole proprietor, Berlin (https://sippar.network/legal.ht
 Terms and support: https://sippar.network/api/sippar/sell/terms.
 Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/sell/catalog`.
 
-From $0.10 to $0.98 a call. Each price is one default call, and the 402 quotes the exact request.
+From $0.10 to $1.12 a call. Each price is one default call, and the 402 quotes the exact request.
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/sell/ai-visibility` | What AI chat models say about a brand when buyers ask them, from the models' own knowledge… | about $0.98, from live model rates | `query`, `category` |
+| `POST /api/sippar/sell/ai-visibility` | What AI chat models say about a brand when buyers ask them, from the models' own knowledge… | about $1.12, from live model rates | `query`, `category` |
 | `POST /api/sippar/sell/ask-model` | One AI model, your own prompt, its answer exactly as written | $0.10 | `query`, `family` |
-| `POST /api/sippar/sell/council` | A council of AI models on one question | about $0.90, from live model rates | `query` |
-| `POST /api/sippar/sell/second-opinion` | A second opinion from several AI models at once | about $0.28, from live model rates | `query` |
-| `POST /api/sippar/sell/ui-review` | A review of a web page's design by several AI models at once | $0.83 | `url` |
+| `POST /api/sippar/sell/council` | A council of AI models on one question | about $1.05, from live model rates | `query` |
+| `POST /api/sippar/sell/second-opinion` | A second opinion from several AI models at once | about $0.31, from live model rates | `query` |
+| `POST /api/sippar/sell/ui-review` | A review of a web page's design by several AI models at once | $0.74 | `url` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
 tokens on Celo; buy picks one of the three dollar tokens.
