@@ -27,7 +27,7 @@ Each model route returns one video clip (MP4) made by the model named in the row
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/sell/media-workflow` | The plan for a picture or video job over Sippar's picture and video models: Sippar searches… | $0.10 | `query` |
+| `POST /api/sippar/sell/media-workflow` | The plan for a picture or video job over Sippar's picture and video models: Sippar searches… | about $0.10, from live model rates | `query`, `size`, `request` |
 | `POST /api/sippar/sell/video-fal-alibaba-happyhorse-1-1-reference-to-video` | alibaba/happyhorse-1.1/reference-to-video | $0.85 | `query` |
 | `POST /api/sippar/sell/video-fal-alibaba-wan-3-0-image-to-video` | alibaba/wan-3.0/image-to-video, AntSeed sellers Open Forge, OpenCheap | $0.61 | `query` |
 | `POST /api/sippar/sell/video-fal-alibaba-wan-3-0-prime-image-to-video` | alibaba/wan-3.0-prime/image-to-video, AntSeed sellers Open Forge, OpenCheap | $0.85 | `query` |
