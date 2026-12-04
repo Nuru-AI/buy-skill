@@ -99,10 +99,8 @@ included, so the price matches it. For this entry's main route:
 ```text
 method: POST
 url:    https://sippar.network/api/sippar/sell/video-kling-v4-image-to-video
-body:   {"query": "ants carry a gold coin across a circuit board and drop it into a glowing jar, slow push-in, no text", "firstFrame": "https://sippar.network/sips-economy-hero.png"}
+body:   {"query": "ants carry a gold coin across a circuit board and drop it into a glowing jar, slow push-in, no text", "firstFrame": "https://sippar.network/samples/picture.jpg"}
 ```
-
-The picture link above is a picture of Sippar's own, there to make the quote; send the user's own.
 
 ## Failures
 
