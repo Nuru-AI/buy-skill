@@ -21,21 +21,25 @@ Operator: Elad Mintzer, sole proprietor, Berlin (https://sippar.network/legal.ht
 Terms and support: https://sippar.network/api/sippar/sell/terms.
 Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/sell/catalog`.
 
-From $0.10 to $1.12 a call. Each price is one default call, and the 402 quotes the exact request.
+From $0.10 to $2.10 a call. Each price is one default call, and the 402 quotes the exact request.
+A price shown as a range follows the live rates of the models and their sellers; the 402 quotes the exact
+request at today's rate, and every quote Sippar has taken so far falls inside the range.
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/sell/ai-visibility` | What AI chat models say about a brand when buyers ask them, from the models' own knowledge… | about $1.12, from live model rates | `query`, `category` |
-| `POST /api/sippar/sell/ask-model` | One AI model, your own prompt, its answer exactly as written | $0.10 | `query`, `family` |
-| `POST /api/sippar/sell/council` | A council of AI models on one question | about $1.05, from live model rates | `query` |
-| `POST /api/sippar/sell/second-opinion` | A second opinion from several AI models at once | about $0.31, from live model rates | `query` |
-| `POST /api/sippar/sell/ui-review` | A review of a web page's design by several AI models at once | $0.74 | `url` |
+| `POST /api/sippar/sell/ai-visibility` | What AI chat models say about a brand when buyers ask them, from the models' own knowledge… | $0.78 to $2.10, follows live model rates | `query`, `category` |
+| `POST /api/sippar/sell/ask-model` | One AI model, your own prompt, its answer exactly as written | $0.10 to $0.13, follows live model rates | `query`, `family` |
+| `POST /api/sippar/sell/council` | A council of AI models on one question | $0.72 to $1.40, follows live model rates | `query` |
+| `POST /api/sippar/sell/second-opinion` | A second opinion from several AI models at once | $0.22 to $0.40, follows live model rates | `query` |
+| `POST /api/sippar/sell/ui-review` | A review of a web page's design by several AI models at once | $0.47 to $1.20, follows live model rates | `url` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
 tokens on Celo; buy picks one of the three dollar tokens.
 
 Data from: AntSeed (https://antseed.com/terms-of-service); Apify (https://docs.apify.com/legal/general-terms-and-conditions); Browserbase (https://www.browserbase.com/legal/terms-of-service). Each answer names its source. Sippar read each source's terms before
 selling what it returns; the pull request that added this entry quotes the part that allows it.
+
+Apify serves one route here, ui-review: Sippar reads the page's text through an Apify Actor (its web-content reader) and sends it to the models with the screenshots. The buyer gets the models' reviews and a count of the page's characters, never the page text or the Actor's output.
 
 ## Buying it
 
