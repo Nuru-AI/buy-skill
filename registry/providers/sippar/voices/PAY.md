@@ -21,22 +21,24 @@ Operator: Elad Mintzer, sole proprietor, Berlin (https://sippar.network/legal.ht
 Terms and support: https://sippar.network/api/sippar/sell/terms.
 Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/sell/catalog`.
 
-From $0.03 to $0.03 a call. Each price is one default call, and the 402 quotes the exact request.
+From $0.03 to $0.038 a call. Each price is one default call, and the 402 quotes the exact request.
+A price shown as a range follows the live rates of the models and their sellers; the 402 quotes the exact
+request at today's rate, and every quote Sippar has taken so far falls inside the range.
 
 Each route returns the text read aloud (audio) by the model named in the row.
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/sell/voice-chatterbox-hd` | Chatterbox HD | $0.03 | `query` |
-| `POST /api/sippar/sell/voice-elevenlabs-turbo-v2-5` | ElevenLabs Turbo v2.5 | $0.03 | `query` |
-| `POST /api/sippar/sell/voice-gemini-3-1-flash` | Gemini 3.1 Flash TTS | $0.03 | `query` |
-| `POST /api/sippar/sell/voice-gradium-v1` | Gradium TTS | $0.03 | `query` |
-| `POST /api/sippar/sell/voice-inworld-1-5-max` | Inworld TTS-1.5 Max | $0.03 | `query` |
-| `POST /api/sippar/sell/voice-kokoro` | Kokoro | $0.03 | `query` |
-| `POST /api/sippar/sell/voice-minimax-speech-02-hd` | MiniMax Speech-02 HD | $0.03 | `query` |
-| `POST /api/sippar/sell/voice-qwen3-0-6b` | Qwen 3 TTS 0.6B | $0.03 | `query` |
-| `POST /api/sippar/sell/voice-qwen3-1-7b` | Qwen 3 TTS 1.7B | $0.03 | `query` |
-| `POST /api/sippar/sell/voice-xai-v1` | xAI TTS v1 | $0.03 | `query` |
+| `POST /api/sippar/sell/voice-chatterbox-hd` | Chatterbox HD | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/sell/voice-elevenlabs-turbo-v2-5` | ElevenLabs Turbo v2.5 | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/sell/voice-gemini-3-1-flash` | Gemini 3.1 Flash TTS | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/sell/voice-gradium-v1` | Gradium TTS | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/sell/voice-inworld-1-5-max` | Inworld TTS-1.5 Max | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/sell/voice-kokoro` | Kokoro | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/sell/voice-minimax-speech-02-hd` | MiniMax Speech-02 HD | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/sell/voice-qwen3-0-6b` | Qwen 3 TTS 0.6B | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/sell/voice-qwen3-1-7b` | Qwen 3 TTS 1.7B | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/sell/voice-xai-v1` | xAI TTS v1 | $0.03 to $0.038, follows live model rates | `query` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
 tokens on Celo; buy picks one of the three dollar tokens.
