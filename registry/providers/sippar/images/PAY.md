@@ -21,55 +21,57 @@ Operator: Elad Mintzer, sole proprietor, Berlin (https://sippar.network/legal.ht
 Terms and support: https://sippar.network/api/sippar/sell/terms.
 Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/sell/catalog`.
 
-From $0.06 to $0.99 a call. Each price is one default call, and the 402 quotes the exact request.
+From $0.048 to $1.30 a call. Each price is one default call, and the 402 quotes the exact request.
+A price shown as a range follows the live rates of the models and their sellers; the 402 quotes the exact
+request at today's rate, and every quote Sippar has taken so far falls inside the range.
 
 Each model route returns one image made by the model named in the row.
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/sell/image-chroma` | Chroma | $0.06 | `query` |
-| `POST /api/sippar/sell/image-flux-2-max` | Flux 2 Max | $0.15 | `query` |
-| `POST /api/sippar/sell/image-flux-2-pro` | Flux 2 Pro | $0.20 | `query` |
-| `POST /api/sippar/sell/image-flux-3-image` | Flux 3 | $0.99 | `query` |
+| `POST /api/sippar/sell/image-chroma` | Chroma | $0.048 to $0.075, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-flux-2-max` | Flux 2 Max | $0.12 to $0.19, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-flux-2-pro` | Flux 2 Pro | $0.16 to $0.25, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-flux-3-image` | Flux 3 | $0.79 to $1.30, follows live model rates | `query` |
 | `POST /api/sippar/sell/image-generation` | One image made from your description by an open-weight model, bought on AntSeed from a pinned… | $0.07 | `query` |
-| `POST /api/sippar/sell/image-gpt-image-1-5` | GPT Image 1.5 | $0.33 | `query` |
-| `POST /api/sippar/sell/image-gpt-image-2` | GPT Image 2 | $0.98 | `query` |
-| `POST /api/sippar/sell/image-gpt-image-2-5-flare` | GPT Image 2.5 Flare | $0.85 | `query` |
-| `POST /api/sippar/sell/image-gpt-image-2-5-sunburst` | GPT Image 2.5 Sunburst | $0.85 | `query` |
-| `POST /api/sippar/sell/image-grok-imagine-image` | Grok Imagine | $0.10 | `query` |
-| `POST /api/sippar/sell/image-grok-imagine-image-2-0` | Grok Imagine 2.0 | $0.12 | `query` |
-| `POST /api/sippar/sell/image-grok-imagine-image-quality` | Grok Imagine High Quality | $0.11 | `query` |
-| `POST /api/sippar/sell/image-hunyuan-image-v3` | Hunyuan Image 3.0 | $0.15 | `query` |
-| `POST /api/sippar/sell/image-ideogram-v4` | Ideogram V4 | $0.11 | `query` |
-| `POST /api/sippar/sell/image-ideogram-v4-5` | Ideogram V4.5 | $0.30 | `query` |
-| `POST /api/sippar/sell/image-imagineart-1-5-pro` | ImagineArt 1.5 Pro | $0.11 | `query` |
-| `POST /api/sippar/sell/image-krea-2-turbo` | Krea 2 Turbo | $0.09 | `query` |
-| `POST /api/sippar/sell/image-krea-v2-large` | Krea v2 Large | $0.12 | `query` |
-| `POST /api/sippar/sell/image-krea-v2-medium` | Krea v2 Medium | $0.09 | `query` |
-| `POST /api/sippar/sell/image-luma-uni-1` | Luma Uni-1 | $0.10 | `query` |
-| `POST /api/sippar/sell/image-luma-uni-1-max` | Luma Uni-1 Max | $0.18 | `query` |
-| `POST /api/sippar/sell/image-muse-image` | Muse Image | $0.07 | `query` |
-| `POST /api/sippar/sell/image-nano-banana-2` | Nano Banana 2 | $0.22 | `query` |
-| `POST /api/sippar/sell/image-nano-banana-2-1` | Nano Banana 2.1 | $0.23 | `query` |
-| `POST /api/sippar/sell/image-nano-banana-2-lite` | Nano Banana 2 Lite | $0.11 | `query` |
-| `POST /api/sippar/sell/image-nano-banana-pro` | Nano Banana Pro | $0.41 | `query` |
-| `POST /api/sippar/sell/image-qwen-image` | Qwen Image | $0.08 | `query` |
-| `POST /api/sippar/sell/image-qwen-image-2` | Qwen Image 2 | $0.16 | `query` |
-| `POST /api/sippar/sell/image-qwen-image-2-1-pro` | Qwen Image 2.1 Pro | $0.10 | `query` |
-| `POST /api/sippar/sell/image-qwen-image-2-1-turbo` | Qwen Image 2.1 Turbo | $0.07 | `query` |
-| `POST /api/sippar/sell/image-qwen-image-2-pro` | Qwen Image 2 Pro | $0.27 | `query` |
-| `POST /api/sippar/sell/image-qwen-image-3` | Qwen Image 3 | $0.09 | `query` |
-| `POST /api/sippar/sell/image-qwen-image-3-pro` | Qwen Image 3 Pro | $0.10 | `query` |
-| `POST /api/sippar/sell/image-recraft-v4` | Recraft V4 | $0.10 | `query` |
-| `POST /api/sippar/sell/image-recraft-v4-pro` | Recraft V4 Pro | $0.37 | `query` |
-| `POST /api/sippar/sell/image-seedream-v4` | Seedream V4.5 | $0.10 | `query` |
-| `POST /api/sippar/sell/image-seedream-v5-lite` | Seedream V5 Lite | $0.10 | `query` |
-| `POST /api/sippar/sell/image-seedream-v5-pro` | Seedream V5 Pro | $0.30 | `query` |
-| `POST /api/sippar/sell/image-upscale` | Sharpen and upscale your picture | $0.12 | `query` |
-| `POST /api/sippar/sell/image-venice-sd35` | Venice SD35 | $0.06 | `query` |
-| `POST /api/sippar/sell/image-wan-2-7-pro-text-to-image` | Wan 2.7 Pro | $0.15 | `query` |
-| `POST /api/sippar/sell/image-wan-2-7-text-to-image` | Wan 2.7 | $0.13 | `query` |
-| `POST /api/sippar/sell/image-z-image-turbo` | Z-Image Turbo | $0.07 | `query` |
+| `POST /api/sippar/sell/image-gpt-image-1-5` | GPT Image 1.5 | $0.26 to $0.42, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-gpt-image-2` | GPT Image 2 | $0.78 to $1.30, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-gpt-image-2-5-flare` | GPT Image 2.5 Flare | $0.68 to $1.10, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-gpt-image-2-5-sunburst` | GPT Image 2.5 Sunburst | $0.68 to $1.10, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-grok-imagine-image` | Grok Imagine | $0.08 to $0.13, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-grok-imagine-image-2-0` | Grok Imagine 2.0 | $0.096 to $0.15, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-grok-imagine-image-quality` | Grok Imagine High Quality | $0.088 to $0.14, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-hunyuan-image-v3` | Hunyuan Image 3.0 | $0.12 to $0.19, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-ideogram-v4` | Ideogram V4 | $0.088 to $0.14, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-ideogram-v4-5` | Ideogram V4.5 | $0.24 to $0.38, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-imagineart-1-5-pro` | ImagineArt 1.5 Pro | $0.088 to $0.14, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-krea-2-turbo` | Krea 2 Turbo | $0.072 to $0.12, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-krea-v2-large` | Krea v2 Large | $0.096 to $0.15, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-krea-v2-medium` | Krea v2 Medium | $0.072 to $0.12, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-luma-uni-1` | Luma Uni-1 | $0.08 to $0.13, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-luma-uni-1-max` | Luma Uni-1 Max | $0.14 to $0.23, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-muse-image` | Muse Image | $0.056 to $0.14, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-nano-banana-2` | Nano Banana 2 | $0.17 to $0.28, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-nano-banana-2-1` | Nano Banana 2.1 | $0.18 to $0.29, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-nano-banana-2-lite` | Nano Banana 2 Lite | $0.088 to $0.14, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-nano-banana-pro` | Nano Banana Pro | $0.32 to $0.52, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-qwen-image` | Qwen Image | $0.064 to $0.10, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-qwen-image-2` | Qwen Image 2 | $0.12 to $0.20, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-qwen-image-2-1-pro` | Qwen Image 2.1 Pro | $0.08 to $0.13, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-qwen-image-2-1-turbo` | Qwen Image 2.1 Turbo | $0.056 to $0.088, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-qwen-image-2-pro` | Qwen Image 2 Pro | $0.21 to $0.34, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-qwen-image-3` | Qwen Image 3 | $0.072 to $0.12, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-qwen-image-3-pro` | Qwen Image 3 Pro | $0.08 to $0.13, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-recraft-v4` | Recraft V4 | $0.08 to $0.13, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-recraft-v4-pro` | Recraft V4 Pro | $0.29 to $0.47, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-seedream-v4` | Seedream V4.5 | $0.08 to $0.13, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-seedream-v5-lite` | Seedream V5 Lite | $0.08 to $0.13, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-seedream-v5-pro` | Seedream V5 Pro | $0.24 to $0.38, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-upscale` | Sharpen and upscale your picture | $0.12 | `referenceImage` |
+| `POST /api/sippar/sell/image-venice-sd35` | Venice SD35 | $0.048 to $0.075, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-wan-2-7-pro-text-to-image` | Wan 2.7 Pro | $0.12 to $0.19, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-wan-2-7-text-to-image` | Wan 2.7 | $0.10 to $0.17, follows live model rates | `query` |
+| `POST /api/sippar/sell/image-z-image-turbo` | Z-Image Turbo | $0.056 to $0.088, follows live model rates | `query` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
 tokens on Celo; buy picks one of the three dollar tokens.
