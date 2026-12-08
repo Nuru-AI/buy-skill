@@ -1,11 +1,11 @@
 ---
 name: sippar/videos-from-pictures-and-clips
 title: Sippar Studio, video from your picture or clip (x402)
-description: One short video clip per call from the model you pick, made from your own picture or clip: a clip that starts on your picture, one that keeps the subject of your pictures, your clip remade, or a face speaking your voice track. Models include Kling, Seedance, Wan, MiniMax, Vidu and OmniHuman. Priced per clip at the chosen length and resolution, or per second of your clip or track; the 402 quotes the exact request. A clip takes a minute or two.
+description: One short video clip per call from the model you pick, starting on your own picture. Models include Kling, Veo, Seedance, Wan, MiniMax, Gemini Omni and Grok Imagine. Priced per clip at the chosen length and resolution; the 402 quotes the exact request. A clip takes a minute or two.
 category: media
 stage: experimental
-aliases: [sippar, video, image-to-video, video-to-video, lip-sync, kling, seedance, wan, minimax, omnihuman]
-service_url: https://sippar.network/api/sippar/sell/video-kling-v4-image-to-video
+aliases: [sippar, video, image-to-video, kling, veo, seedance, wan, minimax, gemini-omni, grok-imagine]
+service_url: https://sippar.network/api/sippar/buy/video-fal-kling-video-v3-pro-image-to-video
 payment:
   schemes: [exact]
   networks: [celo]
@@ -19,76 +19,33 @@ payment:
 Sold directly by Sippar (sippar.network), not through the buy gateway: the payment goes to the seller's wallet.
 Operator: Elad Mintzer, sole proprietor, Berlin (https://sippar.network/legal.html), elad@sippar.network.
 Terms and support: https://sippar.network/api/sippar/sell/terms.
-Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/sell/catalog`.
+Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/buy/catalog`.
 
-From $0.12 to $2.40 a call. Each price is one default call, and the 402 quotes the exact request.
+From $0.30 to $2.40 a call. Each price is one default call, and the 402 quotes the exact request.
 A price shown as a range follows the live rates of the models and their sellers; the 402 quotes the exact
-request at today's rate, and every quote Sippar has taken so far falls inside the range.
+request at today's rate. Where the code has a lowest price, the range starts there; its top is a quarter
+above the dearest quote Sippar has seen. The 402 is always the price.
 
-Each route returns one video clip (MP4) made by the model named in the row from what you send besides the description: `firstFrame`, the picture the clip starts on; `referenceImage`, pictures of a subject the clip keeps; `video`, your clip to remake (priced per second of it); or `firstFrame`, `referenceAudio` and `people` for a face that speaks your voice track (priced per second of the track). Each is a public https:// link; the row names the fields its model needs.
+Each route returns one video clip (MP4) made by the model named in the row from your description and `firstFrame`, the picture the clip starts on: a public https:// link.
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/sell/video-fal-alibaba-happyhorse-1-1-reference-to-video` | alibaba/happyhorse-1.1/reference-to-video | $0.68 to $1.10, follows live model rates | `query`, `referenceImage` |
-| `POST /api/sippar/sell/video-fal-alibaba-wan-3-0-image-to-video` | alibaba/wan-3.0/image-to-video, AntSeed sellers Open Forge, OpenCheap | $0.48 to $0.77, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-alibaba-wan-3-0-prime-image-to-video` | alibaba/wan-3.0-prime/image-to-video, AntSeed sellers Open Forge, OpenCheap | $0.68 to $1.10, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-bytedance-omnihuman-v2` | bytedance/omnihuman/v2 | $0.59 to $0.93, follows live model rates | `query`, `firstFrame`, `referenceAudio`, `people` |
-| `POST /api/sippar/sell/video-fal-bytedance-seedance-2-0-fast-image-to-video` | bytedance/seedance-2.0/fast/image-to-video | $0.73 to $1.20, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-bytedance-seedance-2-0-image-to-video` | bytedance/seedance-2.0/image-to-video | $0.88 to $1.40, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-bytedance-seedance-2-5-image-to-video` | bytedance/seedance-2.5/image-to-video | $1.20 to $2.40, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-bytedance-seedance-2-5-reference-to-video` | bytedance/seedance-2.5/reference-to-video, AntSeed sellers Open Forge, SCloud | $1.20 to $2.10, follows live model rates | `query`, `referenceImage` |
-| `POST /api/sippar/sell/video-fal-google-gemini-omni-flash-v1-1-image-to-video` | google/gemini-omni-flash/v1.1/image-to-video | $0.48 to $0.77, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-kling-v4-video-to-video-edit` | kling/v4/video-to-video/edit | $1.00 to $1.60, follows live model rates | `query`, `video` |
-| `POST /api/sippar/sell/video-fal-kling-video-ai-avatar-v2-pro` | fal-ai/kling-video/ai-avatar/v2/pro | $0.56 to $0.88, follows live model rates | `query`, `firstFrame`, `referenceAudio`, `people` |
-| `POST /api/sippar/sell/video-fal-kling-video-ai-avatar-v2-standard` | fal-ai/kling-video/ai-avatar/v2/standard | $0.28 to $0.44, follows live model rates | `query`, `firstFrame`, `referenceAudio`, `people` |
-| `POST /api/sippar/sell/video-fal-kling-video-v3-pro-image-to-video` | fal-ai/kling-video/v3/pro/image-to-video | $0.94 to $1.50, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-kling-video-v3-standard-image-to-video` | fal-ai/kling-video/v3/standard/image-to-video | $0.70 to $1.10, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-kling-video-v3-standard-motion-control` | fal-ai/kling-video/v3/standard/motion-control | $0.62 to $0.98, follows live model rates | `query`, `video`, `referenceImage` |
-| `POST /api/sippar/sell/video-fal-minimax-h3-image-to-video` | minimax/h3/image-to-video | $0.30 to $0.48, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-minimax-h3-max-image-to-video` | minimax/h3-max/image-to-video | $0.40 to $0.63, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-wan-v2-7-edit-video` | fal-ai/wan/v2.7/edit-video | $0.49 to $0.78, follows live model rates | `query`, `video` |
-| `POST /api/sippar/sell/video-fal-xai-grok-imagine-video-v1-5-image-to-video` | xai/grok-imagine-video/v1.5/image-to-video | $0.68 to $1.10, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-fal-xai-grok-imagine-video-v1-5-lite-image-to-video` | xai/grok-imagine-video/v1.5/lite/image-to-video | $0.16 to $0.27, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-flux-3-image-to-video` | blackforestlabs/flux-3/image-to-video | $0.81 to $1.30, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-flux-3-max-image-to-video` | flux-3-max-image-to-video | $0.40 to $0.64, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-gemini-omni-flash-1-1-image-to-video` | gemini-omni-flash-1-1-image-to-video | $0.25 to $0.40, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-grok-imagine-1-5-image-to-video-private` | grok-imagine-1-5-image-to-video-private | $0.44 to $0.69, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-grok-imagine-1-5-lite-image-to-video` | grok-imagine-1-5-lite-image-to-video | $0.12 to $0.19, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-happyhorse-1-1-image-to-video` | happyhorse-1-1-image-to-video | $0.38 to $0.60, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-kling-o3-4k-image-to-video` | kling-o3-4k-image-to-video | $1.10 to $1.80, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-kling-o3-pro-image-to-video` | kling-o3-pro-image-to-video | $0.41 to $0.65, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-kling-o3-standard-image-to-video` | kling-o3-standard-image-to-video | $0.30 to $0.48, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-kling-v3-pro-image-to-video` | kling-v3-pro-image-to-video | $0.49 to $0.78, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-kling-v3-pro-motion-control` | kling-v3-pro-motion-control | $0.51 to $0.80, follows live model rates | `query`, `video`, `referenceImage` |
-| `POST /api/sippar/sell/video-kling-v3-standard-image-to-video` | kling-v3-standard-image-to-video | $0.37 to $0.59, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-kling-v3-standard-motion-control` | kling-v3-standard-motion-control | $0.39 to $0.62, follows live model rates | `query`, `video`, `referenceImage` |
-| `POST /api/sippar/sell/video-kling-v3-turbo-pro-image-to-video` | kling-v3-turbo-pro-image-to-video | $0.38 to $0.60, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-kling-v3-turbo-standard-image-to-video` | kling-v3-turbo-standard-image-to-video | $0.31 to $0.49, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-kling-v4-flash-video-to-video` | kling-v4-flash-video-to-video | $0.44 to $0.69, follows live model rates | `query`, `video` |
-| `POST /api/sippar/sell/video-kling-v4-image-to-video` | kling-v4-image-to-video | $0.48 to $0.75, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-kling-v4-reference-to-video` | kling-v4-reference-to-video | $0.48 to $0.75, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-ltx-2-5-pro-image-to-video` | ltx-2-5-pro-image-to-video | $0.43 to $0.68, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-minimax-h3-image-to-video` | minimax-h3-image-to-video | $0.28 to $0.44, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-minimax-h3-max-image-to-video` | minimax-h3-max-image-to-video | $0.19 to $0.39, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-pixverse-c1-image-to-video` | pixverse-c1-image-to-video | $0.18 to $0.29, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-seedance-2-0-fast-image-to-video-basic` | seedance-2-0-fast-image-to-video-basic | $0.44 to $0.70, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-seedance-2-0-image-to-video-basic` | seedance-2-0-image-to-video-basic | $0.56 to $0.88, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-seedance-2-0-mini-image-to-video-basic` | seedance-2-0-mini-image-to-video-basic | $0.24 to $0.38, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-seedance-2-5-flash-reference-to-video-basic` | seedance-2-5-flash-reference-to-video-basic | $0.68 to $1.10, follows live model rates | `query`, `referenceImage` |
-| `POST /api/sippar/sell/video-seedance-2-5-image-to-video-basic` | seedance-2-5-image-to-video-basic | $0.96 to $1.50, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-seedance-2-5-reference-to-video` | seedance-2-5-reference-to-video, AntSeed sellers Banter | $0.96 to $1.50, follows live model rates | `query`, `referenceImage` |
-| `POST /api/sippar/sell/video-seedance-2-5-reference-to-video-basic` | seedance-2-5-reference-to-video-basic | $0.96 to $1.50, follows live model rates | `query`, `referenceImage` |
-| `POST /api/sippar/sell/video-veo3-1-fast-image-to-video` | fal-ai/veo3.1/fast/image-to-video | $0.58 to $0.92, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-veo3-1-full-image-to-video` | veo3.1-full-image-to-video | $0.92 to $1.50, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-vidu-q3-image-to-video` | vidu-q3-image-to-video | $0.47 to $0.74, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-wan-2-7-video-to-video` | wan-2-7-video-to-video | $0.60 to $0.94, follows live model rates | `query`, `video` |
-| `POST /api/sippar/sell/video-wan-3-0-image-to-video` | wan-3-0-image-to-video, AntSeed sellers Apex Ant, Venice.ai Proxy, attacompute.ai | $0.35 to $0.55, follows live model rates | `query`, `firstFrame` |
-| `POST /api/sippar/sell/video-wan-3-0-prime-image-to-video` | wan-3-0-prime-image-to-video, AntSeed sellers Apex Ant | $0.33 to $0.70, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-alibaba-wan-3-0-image-to-video` | alibaba/wan-3.0/image-to-video | $0.48 to $0.77, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-alibaba-wan-3-0-prime-image-to-video` | alibaba/wan-3.0-prime/image-to-video | $0.68 to $1.10, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-bytedance-seedance-2-0-fast-image-to-video` | bytedance/seedance-2.0/fast/image-to-video | $0.73 to $1.20, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-bytedance-seedance-2-0-image-to-video` | bytedance/seedance-2.0/image-to-video | $0.88 to $1.40, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-bytedance-seedance-2-5-image-to-video` | bytedance/seedance-2.5/image-to-video | $1.20 to $2.40, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-google-gemini-omni-flash-v1-1-image-to-video` | google/gemini-omni-flash/v1.1/image-to-video | $0.48 to $0.77, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-kling-video-v3-pro-image-to-video` | fal-ai/kling-video/v3/pro/image-to-video | $0.94 to $1.50, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-kling-video-v3-standard-image-to-video` | fal-ai/kling-video/v3/standard/image-to-video | $0.70 to $1.10, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-minimax-h3-image-to-video` | minimax/h3/image-to-video | $0.30 to $0.48, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-fal-xai-grok-imagine-video-v1-5-image-to-video` | xai/grok-imagine-video/v1.5/image-to-video | $0.68 to $1.10, follows live model rates | `query`, `firstFrame` |
+| `POST /api/sippar/buy/video-veo3-1-fast-image-to-video` | fal-ai/veo3.1/fast/image-to-video | $0.58 to $0.92, follows live model rates | `query`, `firstFrame` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
 tokens on Celo; buy picks one of the three dollar tokens.
 
-Data from: AntSeed (https://antseed.com/terms-of-service). Each answer names its source. Sippar read each source's terms before
+Data from: klinn, an AntSeed seller (https://opencheap.si/terms); AntSeed, the marketplace those sellers sell on (https://antseed.com/terms-of-service). Each answer names its source. Sippar read each source's terms before
 selling what it returns; the pull request that added this entry quotes the part that allows it.
 
 ## Buying it
@@ -98,7 +55,7 @@ included, so the price matches it. For this entry's main route:
 
 ```text
 method: POST
-url:    https://sippar.network/api/sippar/sell/video-kling-v4-image-to-video
+url:    https://sippar.network/api/sippar/buy/video-fal-kling-video-v3-pro-image-to-video
 body:   {"query": "ants carry a gold coin across a circuit board and drop it into a glowing jar, slow push-in, no text", "firstFrame": "https://sippar.network/samples/picture.jpg"}
 ```
 
