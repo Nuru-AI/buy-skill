@@ -21,28 +21,30 @@ Operator: Elad Mintzer, sole proprietor, Berlin (https://sippar.network/legal.ht
 Terms and support: https://sippar.network/api/sippar/sell/terms.
 Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/buy/catalog`.
 
-From $0.03 a call. Each price is one default call, and the 402 quotes the exact request.
+From $0.03 to $0.95 a call. Each price is one default call, and the 402 quotes the exact request.
+A voice is priced by the length of the text. Each row gives the price of a short text and of the longest
+text one call takes, at today's rates; the 402 quotes the exact text.
 
 Each route returns the text read aloud (audio) by the model named in the row.
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/buy/voice-chatterbox-hd` | Chatterbox HD | from $0.03, per character | `query` |
-| `POST /api/sippar/buy/voice-elevenlabs-turbo-v2-5` | ElevenLabs Turbo v2.5 | from $0.03, per character | `query` |
-| `POST /api/sippar/buy/voice-gemini-3-1-flash` | Gemini 3.1 Flash TTS | from $0.03, per character | `query` |
-| `POST /api/sippar/buy/voice-gradium-v1` | Gradium TTS | from $0.03, per character | `query` |
-| `POST /api/sippar/buy/voice-inworld-1-5-max` | Inworld TTS-1.5 Max | from $0.03, per character | `query` |
-| `POST /api/sippar/buy/voice-kokoro` | Kokoro | from $0.03, per character | `query` |
-| `POST /api/sippar/buy/voice-minimax-speech-02-hd` | MiniMax Speech-02 HD | from $0.03, per character | `query` |
-| `POST /api/sippar/buy/voice-qwen3-0-6b` | Qwen 3 TTS 0.6B | from $0.03, per character | `query` |
-| `POST /api/sippar/buy/voice-qwen3-1-7b` | Qwen 3 TTS 1.7B | from $0.03, per character | `query` |
-| `POST /api/sippar/buy/voice-xai-v1` | xAI TTS v1 | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-chatterbox-hd` | Chatterbox HD | $0.03 to $0.25 (up to 1,500 characters) | `query` |
+| `POST /api/sippar/buy/voice-elevenlabs-turbo-v2-5` | ElevenLabs Turbo v2.5 | $0.03 to $0.30 (up to 4,096 characters) | `query` |
+| `POST /api/sippar/buy/voice-gemini-3-1-flash` | Gemini 3.1 Flash TTS | $0.03 to $0.20 (up to 1,000 characters) | `query` |
+| `POST /api/sippar/buy/voice-gradium-v1` | Gradium TTS | $0.03 to $0.42 (up to 4,096 characters) | `query` |
+| `POST /api/sippar/buy/voice-inworld-1-5-max` | Inworld TTS-1.5 Max | $0.03 to $0.11 (up to 1,500 characters) | `query` |
+| `POST /api/sippar/buy/voice-kokoro` | Kokoro | $0.03 (up to 4,096 characters) | `query` |
+| `POST /api/sippar/buy/voice-minimax-speech-02-hd` | MiniMax Speech-02 HD | $0.03 to $0.56 (up to 4,096 characters) | `query` |
+| `POST /api/sippar/buy/voice-qwen3-0-6b` | Qwen 3 TTS 0.6B | $0.03 to $0.74 (up to 4,096 characters) | `query` |
+| `POST /api/sippar/buy/voice-qwen3-1-7b` | Qwen 3 TTS 1.7B | $0.03 to $0.95 (up to 4,096 characters) | `query` |
+| `POST /api/sippar/buy/voice-xai-v1` | xAI TTS v1 | $0.03 to $0.12 (up to 4,096 characters) | `query` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
 tokens on Celo; buy picks one of the three dollar tokens.
 
-Data from: Surplus Intelligence, a marketplace whose sellers resell their own keys for each model's upstream provider, paid per call over x402 (https://surplusintelligence.ai/terms-of-service); AiSpace, which runs each model it sells on Venice and is paid per call over x402 (https://aispace.bot/legal/terms); Venice (https://venice.ai/legal/tos). Each answer names its source. Sippar read each source's terms before
-selling what it returns; the pull request that added this entry quotes the part that allows it.
+Data from: Surplus Intelligence, the merchant of record for inference fulfilled by the sellers registered with it, paid per call over x402 (https://surplusintelligence.ai/terms-of-service); AiSpace, which runs each model it sells on Venice and is paid per call over x402 (https://aispace.bot/legal/terms); Venice (https://venice.ai/legal/tos). Each answer names its source. Sippar is responsible for the right to sell
+what it returns.
 
 ## Buying it
 
