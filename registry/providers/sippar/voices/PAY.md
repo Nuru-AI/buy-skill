@@ -1,11 +1,11 @@
 ---
 name: sippar/voices
 title: Sippar Studio, text read aloud (x402)
-description: Text read aloud by the voice model you pick, among them ElevenLabs, Gemini, MiniMax, Kokoro, Qwen3, Inworld and Chatterbox. Send the text and a voice. A long text is read in order and also returned as one joined audio file. Priced per character, and the 402 quotes the exact text.
+description: Text read aloud by the voice model you pick: ElevenLabs, Gemini, MiniMax, Kokoro, xAI, Inworld, Gradium, Chatterbox or Qwen3. Send the text and pick one of the model's own voices. Priced per character, and the 402 quotes the exact text.
 category: media
 stage: experimental
-aliases: [sippar, voice, tts, text-to-speech, elevenlabs, kokoro, minimax, gemini]
-service_url: https://sippar.network/api/sippar/sell/voice-kokoro
+aliases: [sippar, voice, tts, text-to-speech, elevenlabs, kokoro, minimax, gemini, xai, inworld, chatterbox, qwen3]
+service_url: https://sippar.network/api/sippar/buy/voice-kokoro
 payment:
   schemes: [exact]
   networks: [celo]
@@ -19,31 +19,29 @@ payment:
 Sold directly by Sippar (sippar.network), not through the buy gateway: the payment goes to the seller's wallet.
 Operator: Elad Mintzer, sole proprietor, Berlin (https://sippar.network/legal.html), elad@sippar.network.
 Terms and support: https://sippar.network/api/sippar/sell/terms.
-Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/sell/catalog`.
+Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/buy/catalog`.
 
-From $0.03 to $0.038 a call. Each price is one default call, and the 402 quotes the exact request.
-A price shown as a range follows the live rates of the models and their sellers; the 402 quotes the exact
-request at today's rate, and every quote Sippar has taken so far falls inside the range.
+From $0.03 a call. Each price is one default call, and the 402 quotes the exact request.
 
 Each route returns the text read aloud (audio) by the model named in the row.
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/sell/voice-chatterbox-hd` | Chatterbox HD | $0.03 to $0.038, follows live model rates | `query` |
-| `POST /api/sippar/sell/voice-elevenlabs-turbo-v2-5` | ElevenLabs Turbo v2.5 | $0.03 to $0.038, follows live model rates | `query` |
-| `POST /api/sippar/sell/voice-gemini-3-1-flash` | Gemini 3.1 Flash TTS | $0.03 to $0.038, follows live model rates | `query` |
-| `POST /api/sippar/sell/voice-gradium-v1` | Gradium TTS | $0.03 to $0.038, follows live model rates | `query` |
-| `POST /api/sippar/sell/voice-inworld-1-5-max` | Inworld TTS-1.5 Max | $0.03 to $0.038, follows live model rates | `query` |
-| `POST /api/sippar/sell/voice-kokoro` | Kokoro | $0.03 to $0.038, follows live model rates | `query` |
-| `POST /api/sippar/sell/voice-minimax-speech-02-hd` | MiniMax Speech-02 HD | $0.03 to $0.038, follows live model rates | `query` |
-| `POST /api/sippar/sell/voice-qwen3-0-6b` | Qwen 3 TTS 0.6B | $0.03 to $0.038, follows live model rates | `query` |
-| `POST /api/sippar/sell/voice-qwen3-1-7b` | Qwen 3 TTS 1.7B | $0.03 to $0.038, follows live model rates | `query` |
-| `POST /api/sippar/sell/voice-xai-v1` | xAI TTS v1 | $0.03 to $0.038, follows live model rates | `query` |
+| `POST /api/sippar/buy/voice-chatterbox-hd` | Chatterbox HD | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-elevenlabs-turbo-v2-5` | ElevenLabs Turbo v2.5 | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-gemini-3-1-flash` | Gemini 3.1 Flash TTS | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-gradium-v1` | Gradium TTS | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-inworld-1-5-max` | Inworld TTS-1.5 Max | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-kokoro` | Kokoro | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-minimax-speech-02-hd` | MiniMax Speech-02 HD | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-qwen3-0-6b` | Qwen 3 TTS 0.6B | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-qwen3-1-7b` | Qwen 3 TTS 1.7B | from $0.03, per character | `query` |
+| `POST /api/sippar/buy/voice-xai-v1` | xAI TTS v1 | from $0.03, per character | `query` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
 tokens on Celo; buy picks one of the three dollar tokens.
 
-Data from: AntSeed (https://antseed.com/terms-of-service). Each answer names its source. Sippar read each source's terms before
+Data from: Surplus Intelligence, a marketplace whose sellers resell their own keys for each model's upstream provider, paid per call over x402 (https://surplusintelligence.ai/terms-of-service); AiSpace, which runs each model it sells on Venice and is paid per call over x402 (https://aispace.bot/legal/terms); Venice (https://venice.ai/legal/tos). Each answer names its source. Sippar read each source's terms before
 selling what it returns; the pull request that added this entry quotes the part that allows it.
 
 ## Buying it
@@ -53,8 +51,8 @@ included, so the price matches it. For this entry's main route:
 
 ```text
 method: POST
-url:    https://sippar.network/api/sippar/sell/voice-kokoro
-body:   {"query": "Hello from Sippar. This voice was bought on AntSeed and paid per character."}
+url:    https://sippar.network/api/sippar/buy/voice-kokoro
+body:   {"query": "Hello from Sippar. This voice is paid per character."}
 ```
 
 ## Failures
