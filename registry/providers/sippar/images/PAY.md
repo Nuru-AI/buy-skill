@@ -72,8 +72,8 @@ Each model route returns one image made by the model named in the row.
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
 tokens on Celo; buy picks one of the three dollar tokens.
 
-Data from: AiSpace, which runs each model it sells on Venice and is paid per call over x402 (https://aispace.bot/legal/terms); Surplus Intelligence, a marketplace whose sellers resell their own keys for each model's upstream provider, paid per call over x402 (https://surplusintelligence.ai/terms-of-service); Venice (https://venice.ai/legal/tos). Each answer names its source. Sippar read each source's terms before
-selling what it returns; the pull request that added this entry quotes the part that allows it.
+Data from: AiSpace, which runs each model it sells on Venice and is paid per call over x402 (https://aispace.bot/legal/terms); Surplus Intelligence, the merchant of record for inference fulfilled by the sellers registered with it, paid per call over x402 (https://surplusintelligence.ai/terms-of-service); Venice (https://venice.ai/legal/tos). Each answer names its source. Sippar is responsible for the right to sell
+what it returns.
 
 ## Buying it
 
@@ -98,7 +98,7 @@ body:   {"query": "a copper lighthouse on a navy rock, flat illustration"}
 
 - Sippar keeps no log of request text. A delivered answer is held 15 minutes so it can be collected again
   without paying twice, then dropped. Send only text the user agreed to share, without personal data or secrets.
-- A picture you send must be the user's or one they may use. No real person's likeness without their consent,
-  no pictures taken from the media or of public figures, and never sexual content involving minors. When a
-  picture shows a real person, say who is in it (the `people` field). Sippar checks every description and
-  picture before anything is made and refuses what breaks these rules.
+- `image-upscale` is the only route that takes a picture. Send only the user's own picture or one they may use:
+  no real person's likeness without their consent, no pictures taken from the media or of public figures, and never
+  sexual content involving minors. It enlarges the picture as sent. On every other route Sippar checks the
+  description before the picture is made and the picture before it is delivered, and refuses what breaks these rules.
