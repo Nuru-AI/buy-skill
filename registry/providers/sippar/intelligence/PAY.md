@@ -21,18 +21,17 @@ Operator: Elad Mintzer, sole proprietor, Berlin (https://sippar.network/legal.ht
 Terms and support: https://sippar.network/api/sippar/sell/terms.
 Every route's full options and an example request are in the free catalogue, `GET https://sippar.network/api/sippar/buy/catalog`.
 
-From $0.10 to $2.50 a call. Each price is one default call, and the 402 quotes the exact request.
-A price shown as a range follows the live rates of the models and their sellers; the 402 quotes the exact
-request at today's rate. Where the code has a lowest price, the range starts there; its top is a quarter
-above the dearest quote Sippar has seen. The 402 is always the price.
+From $0.10 a call. The 402 quotes the exact request, and is always the price.
+Prices follow the live rates of the models and their sellers and move during the day, so no top price is
+listed. Each row gives the lowest price a call can have, and the free catalogue's price on the day named.
 
 | route | what comes back | price | example body fields |
 |---|---|---|---|
-| `POST /api/sippar/buy/ai-visibility` | What AI chat models say about a brand when buyers ask them, from the models' own knowledge… | $0.10 to $2.50, follows live model rates | `query`, `category` |
-| `POST /api/sippar/buy/ask-model` | One AI model, your own prompt, its answer exactly as written | $0.10 to $0.13, follows live model rates | `query`, `family` |
-| `POST /api/sippar/buy/council` | A council of AI models on one question | $0.10 to $1.40, follows live model rates | `query` |
-| `POST /api/sippar/buy/second-opinion` | A second opinion from several AI models at once | $0.10 to $0.40, follows live model rates | `query` |
-| `POST /api/sippar/buy/ui-review` | A review of a web page's design by several AI models at once | $0.10 to $1.20, follows live model rates | `url` |
+| `POST /api/sippar/buy/ai-visibility` | What AI chat models say about a brand when buyers ask them, from the models' own knowledge… | from $0.10; $2.57 in the catalogue on 18 December 2026 | `query`, `category` |
+| `POST /api/sippar/buy/ask-model` | One AI model, your own prompt, its answer exactly as written | from $0.10; $0.19 in the catalogue on 18 December 2026 | `query`, `family` |
+| `POST /api/sippar/buy/council` | A council of AI models on one question | from $0.10; $1.56 in the catalogue on 18 December 2026 | `query` |
+| `POST /api/sippar/buy/second-opinion` | A second opinion from several AI models at once | from $0.10; $0.39 in the catalogue on 18 December 2026 | `query` |
+| `POST /api/sippar/buy/ui-review` | A review of a web page's design by several AI models at once | from $0.10; $1.03 in the catalogue on 18 December 2026 | `url` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
 tokens on Celo; buy picks one of the three dollar tokens.
