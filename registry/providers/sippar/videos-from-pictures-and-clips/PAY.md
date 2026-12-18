@@ -36,7 +36,7 @@ Each route returns one video clip (MP4) made by the model named in the row from 
 | `POST /api/sippar/buy/video-kling-v4-flash-video-to-video` | kling-v4-flash-video-to-video | $0.30 (a 3 s clip) to $1.03 (a 10 s clip) | `query`, `video` |
 | `POST /api/sippar/buy/video-seedance-2-0-fast-image-to-video-basic` | seedance-2-0-fast-image-to-video-basic | $0.19 (4 s at 480p) to $1.44 (15 s at 720p) | `query`, `firstFrame` |
 | `POST /api/sippar/buy/video-seedance-2-5-image-to-video-basic` | seedance-2-5-image-to-video-basic | $0.32 (4 s at 480p) to $2.65 (15 s at 720p) | `query`, `firstFrame` |
-| `POST /api/sippar/buy/video-wan-2-7-video-to-video` | wan-2-7-video-to-video | $0.29 (a 2 s clip) to $1.40 (a 10 s clip) | `query`, `video` |
+| `POST /api/sippar/buy/video-wan-2-7-video-to-video` | wan-2-7-video-to-video | $0.28 (a 2 s clip) to $1.40 (a 10 s clip) | `query`, `video` |
 | `POST /api/sippar/buy/video-wan-3-0-prime-image-to-video` | wan-3-0-prime-image-to-video | $0.08 (2 s at 480p) to $1.23 (15 s at 720p) | `query`, `firstFrame` |
 
 Prices are in USDC, USD₮ or USA₮ on Celo. The 402 also offers USDC on Base and the wARS and wBRL peso and real
@@ -72,5 +72,9 @@ body:   {"query": "ants carry a gold coin across a circuit board and drop it int
   without paying twice, then dropped. Send only text the user agreed to share, without personal data or secrets.
 - A picture or clip you send must be the user's or one they may use. No real person's likeness without their consent,
   nothing taken from the media or showing public figures, and never sexual content involving minors. When a picture
-  or clip shows a real person, say who is in it (the `people` field). Sippar checks every description, picture and
-  clip before anything is made and every clip a model makes before it is delivered, and refuses what breaks these rules.
+  or clip shows a real person, say who it is in `people`: `me`, `ai-made`, `agreed` (everyone shown agreed) or `my-child`.
+  Ask the user which of these applies, and never choose for them: Sippar records the answer with the purchase. A
+  picture sent as a link is checked after payment; if it is refused, the response says whether the same payment is
+  still good.
+- Sippar checks every description, picture and clip before anything is made and every clip a model makes before it is
+  delivered, and refuses what breaks these rules.
