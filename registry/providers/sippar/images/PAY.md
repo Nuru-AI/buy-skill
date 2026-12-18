@@ -63,7 +63,7 @@ Each model route returns one image made by the model named in the row.
 | `POST /api/sippar/buy/image-seedream-v4` | Seedream V4.5 | $0.10 | `query` |
 | `POST /api/sippar/buy/image-seedream-v5-lite` | Seedream V5 Lite | $0.10 | `query` |
 | `POST /api/sippar/buy/image-seedream-v5-pro` | Seedream V5 Pro | $0.11 | `query` |
-| `POST /api/sippar/buy/image-upscale` | Sharpen and upscale your picture | $0.12 | `referenceImage` |
+| `POST /api/sippar/buy/image-upscale` | Sharpen and upscale your picture | $0.12 (2x, the default) or $0.24 (`"scale": "4"`) | `referenceImage` |
 | `POST /api/sippar/buy/image-venice-sd35` | Venice SD35 | $0.07 | `query` |
 | `POST /api/sippar/buy/image-wan-2-7-pro-text-to-image` | Wan 2.7 Pro | $0.14 | `query` |
 | `POST /api/sippar/buy/image-wan-2-7-text-to-image` | Wan 2.7 | $0.08 | `query` |
@@ -88,7 +88,7 @@ body:   {"query": "a copper lighthouse on a navy rock, flat illustration"}
 
 ## Failures
 
-- A slow product, such as a video clip, can take minutes. Send `Prefer: respond-async` with the paid call to get
+- A slow product can take minutes. Send `Prefer: respond-async` with the paid call to get
   a free `statusUrl` at once; GET it, unpaid, until `status` is `ready` or `failed`, `Retry-After` seconds apart.
 - If a paid call fails, times out or answers with an error, do not pay again. Tell the user, and reach Sippar
   through the terms page with the payment's transaction reference (`buy receipts` lists it). A call that failed
@@ -100,5 +100,7 @@ body:   {"query": "a copper lighthouse on a navy rock, flat illustration"}
   without paying twice, then dropped. Send only text the user agreed to share, without personal data or secrets.
 - `image-upscale` is the only route that takes a picture. Send only the user's own picture or one they may use:
   no real person's likeness without their consent, no pictures taken from the media or of public figures, and never
-  sexual content involving minors. It enlarges the picture as sent. On every other route Sippar checks the
-  description before the picture is made and the picture before it is delivered, and refuses what breaks these rules.
+  sexual content involving minors. When it shows a real face, say who it is in `people`: `me`, `ai-made`, `agreed`
+  (everyone shown agreed) or `my-child`; without it the picture is refused. Sippar checks the picture before enlarging
+  it and the larger one before delivery. On every other route it checks the description before the picture is made
+  and the picture before it is delivered. It refuses what breaks these rules.
