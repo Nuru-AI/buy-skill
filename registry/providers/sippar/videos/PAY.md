@@ -1,7 +1,7 @@
 ---
 name: sippar/videos
 title: Sippar Studio, video clips from several models (x402)
-description: One short video clip per call from the model you pick, Flux 3 Max, Grok Imagine 1.5 Lite, Seedance 2.0 Mini or Wan 3.0 Prime, made from a description alone, plus a walkthrough video of a public web page. Priced per clip at the chosen length and resolution, and the 402 quotes the exact clip. A clip takes a minute or two. To start from your own picture or clip, see sippar/videos-from-pictures-and-clips.
+description: One short video clip per call from the model you pick, Flux 3 Max, Grok Imagine 1.5 Lite, Seedance 2.0 Mini or Wan 3.0 Prime, made from a description alone, plus a walkthrough video of a public web page. Priced per clip at the chosen length and resolution, and the 402 quotes the exact clip. A clip takes a minute or two.
 category: media
 stage: experimental
 aliases: [sippar, video, clip, flux, grok-imagine, seedance, wan, website-video, walkthrough]
