@@ -60,7 +60,7 @@ wallet. Terms and support: <URL>. Contact: <how a buyer reaches you>.
 |---|---|---|---|
 | `GET /your-route` | <one line> | <amount and token> | <parameters> |
 
-Data from: <your own data, or each upstream source and that its terms allow reselling it>.
+Data from: <your own data, or each upstream source with a link to its terms>.
 
 ## Buying it
 
@@ -94,8 +94,16 @@ Title: `list <org>/<name>`. In the description, answer these, since a maintainer
 - **Operator:** who runs the service, and a contact.
 - **Terms and support:** the URL of the page that says where a buyer goes when a paid call
   fails or needs a refund.
-- **Where the data comes from:** your own, or each upstream source with a link to its terms,
-  and whether those terms allow reselling.
+- **Where the data comes from:** your own, or each upstream source with a link to its terms.
+  If you buy through a marketplace, name and link the marketplace, and name the model or
+  provider on each row; you don't need to link every provider behind it. You are responsible
+  for having the right to sell what you return. We don't ask for proof of an upstream's
+  consent, and we pause or remove the listing if an upstream provider objects.
+- **Personal data and pictures of people:** say so if a route looks up people, contacts or
+  emails, or takes pictures or clips that can show real people. These routes need a policy
+  review before listing, which takes longer. We don't list routes that make videos from
+  pictures or clips of children: say in the entry that you don't allow it, and have the route
+  refuse it.
 - **Facilitator:** the Celo facilitator (`https://api.x402.celo.org`) or which one you use.
 - **ERC-8004 agent id on Celo**, if you have one.
 
