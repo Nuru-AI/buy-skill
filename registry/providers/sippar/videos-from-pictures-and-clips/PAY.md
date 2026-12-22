@@ -71,10 +71,13 @@ body:   {"query": "ants carry a gold coin across a circuit board and drop it int
 - Sippar keeps no log of request text. A delivered answer is held 15 minutes so it can be collected again
   without paying twice, then dropped. Send only text the user agreed to share, without personal data or secrets.
 - A picture or clip you send must be the user's or one they may use. No real person's likeness without their consent,
-  nothing taken from the media or showing public figures, and never sexual content involving minors. When a picture
-  or clip shows a real person, say who it is in `people`: `me`, `ai-made`, `agreed` (everyone shown agreed) or `my-child`.
-  Ask the user which of these applies, and never choose for them: Sippar records the answer with the purchase. A
-  picture sent as a link is checked after payment; if it is refused, the response says whether the same payment is
-  still good.
+  nothing taken from the media or showing public figures, and never sexual content involving minors. Pictures and
+  clips of children are not accepted: Sippar's automated age check estimates the age of each visible face and refuses
+  a picture or clip in which a face reads as possibly under 18. When a picture or clip shows a real person, say who it
+  is in `people`: `me`, `ai-made` or `agreed` (everyone shown is an adult who agreed). Ask the user which applies, and
+  never choose for them: Sippar records the answer with the purchase.
+- Every picture and clip, sent inline (`data:`) or as a link, has its age check before payment, and a refusal there
+  charges nothing. One that cannot be read or checked is refused before payment too. A link is read again when the
+  clip is made; if its file changed and is refused then, the model is not paid and the same payment stays good.
 - Sippar checks every description, picture and clip before anything is made and every clip a model makes before it is
   delivered, and refuses what breaks these rules.
